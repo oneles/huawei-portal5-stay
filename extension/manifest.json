@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Huawei Portal5 Stay",
+  "version": "1.0.0",
+  "description": "Prevent career.huawei.com/reccampportal/portal5 from redirecting to /cn/campus-recruitment.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://career.huawei.com/reccampportal/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
