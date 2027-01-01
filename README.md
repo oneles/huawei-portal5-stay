@@ -30,3 +30,9 @@
 ## 原理说明
 
 两个版本均在 `document-start` 阶段运行（不申请任何额外权限），拦截 `getRecommendLicense` 且包含 `NEW_WEBSITE` 参数的请求（兼容 `XMLHttpRequest` 与 `fetch`），将返回 JSON 中的 `functionStatus` 改为 `"disable"`，从而阻止页面自动跳转到新版入口。
+
+---
+
+## 免责声明
+
+本项目为非官方个人项目，与华为无关，仅用于前端调试与学习交流。请合理使用并遵守目标网站的相关使用条款。
